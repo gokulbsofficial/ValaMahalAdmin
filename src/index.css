@@ -1,0 +1,108 @@
+@import url("https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&display=swap");
+@import "tailwindcss";
+
+/* ==========================================================================
+   VALA MAHAL ADMIN — Dark Dashboard
+   ========================================================================== */
+
+:root {
+  --sidebar-bg:    #0A0A0A;
+  --sidebar-w:     260px;
+  --header-h:      64px;
+
+  --bg:            #111111;
+  --surface:       #181818;
+  --card:          #1E1E1E;
+  --elevated:      #252525;
+  --border:        #2A2A2A;
+  --border-light:  #333333;
+
+  --gold:          #C9A84C;
+  --gold-light:    #E8C97A;
+  --gold-dark:     #9A7D30;
+  --gold-muted:    rgba(201,168,76,0.15);
+
+  --text:          #F0EDE8;
+  --text-secondary:#B8B0A0;
+  --text-muted:    #7A7268;
+
+  --success:       #22C55E;
+  --warning:       #F59E0B;
+  --danger:        #EF4444;
+  --info:          #3B82F6;
+}
+
+@theme {
+  --color-gold:         var(--gold);
+  --color-gold-light:   var(--gold-light);
+  --color-gold-dark:    var(--gold-dark);
+  --color-gold-muted:   var(--gold-muted);
+
+  --color-bg:           var(--bg);
+  --color-surface:      var(--surface);
+  --color-card:         var(--card);
+  --color-elevated:     var(--elevated);
+  --color-border:       var(--border);
+  --color-text:         var(--text);
+  --color-secondary:    var(--text-secondary);
+  --color-muted:        var(--text-muted);
+
+  --color-success:      var(--success);
+  --color-warning:      var(--warning);
+  --color-danger:       var(--danger);
+  --color-info:         var(--info);
+
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+/* ─── Base ───────────────────────────────────────────────────────────── */
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans, system-ui, sans-serif);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+#root { height: 100vh; display: flex; }
+
+/* ─── Scrollbar ──────────────────────────────────────────────────────── */
+
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--gold); }
+
+/* ─── Focus ring ─────────────────────────────────────────────────────── */
+
+:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* ─── Gold gradient ──────────────────────────────────────────────────── */
+
+.text-gold-gradient {
+  background: linear-gradient(135deg, #E8C97A, #C9A84C);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* ─── Transitions ────────────────────────────────────────────────────── */
+
+.transition-base { transition: all 0.2s ease; }
+
+/* ─── Selection ──────────────────────────────────────────────────────── */
+
+::selection { background: rgba(201,168,76,0.25); color: var(--gold-light); }
